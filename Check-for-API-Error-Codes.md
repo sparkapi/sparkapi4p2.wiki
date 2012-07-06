@@ -7,7 +7,7 @@ When making various calls in the PHP API Client, you may want to check for any e
           echo "API Error Message: {$api->last_error_mess}<br>\n";
           exit;
      } else {
-          // enter outcome here if successful call
+          // enter outcome here if successful call (for example print_r($resultscheck);)
      }
 
 # Spark Platform Documentation
