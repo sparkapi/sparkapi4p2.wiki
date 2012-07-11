@@ -1,4 +1,4 @@
-With the newest release of the API, you can now authenticate using either OpenId and OAuth2 or OAuth2 alone.  This page goes over the new [Hybrid Authentication](http://alpha.sparkplatform.com/docs/authentication/openid_oauth2_authentication):
+With the newest release of the API, you can now authenticate using either 'OpenId' and 'OAuth2' or 'OAuth2' alone.  This page goes over the new [Hybrid Authentication](http://alpha.sparkplatform.com/docs/authentication/openid_oauth2_authentication):
 
 # Example
      // Sets the OpenId/OAuth2 Hybrid Authentication
