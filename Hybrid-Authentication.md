@@ -6,7 +6,7 @@ With the newest release of the API, you can now authenticate using 'OpenId' and 
      
      // This is similar to our OAuth2 only authentication call.  The interface for each client is identical.
      // To build the URI to redirect the end user to, invoke the "authentication_endpoint_uri" method, e.g.:
-     header("Location: " . $api->authentication_endpoint_uri);
+     header("Location: " . $api->authentication_endpoint_uri());
      
 # Spark Platform Documentation
 [OpenID + OAuth 2 Hybrid Protocol](http://alpha.sparkplatform.com/docs/authentication/openid_oauth2_authentication)
