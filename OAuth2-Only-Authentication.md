@@ -23,14 +23,14 @@ One of the options to authenticate with is using 'OAuth2' alone method.  This pa
 
      // After this is settled, you should be able to make pulls from the system, for example:
 
-     $resultGetListings = $api-> GetListings();
+     $resultGetListings = $api->GetListings();
      if ($resultGetListings === false) {
           echo "API Error Code: {$api->last_error_code}<br>\n";
           echo "API Error Message: {$api->last_error_mess}<br>\n";
           exit;
      } else {
           print_r($resultGetListings);
-     } ?> <br> <?php	
+     } 	
 
 # Spark Platform Documentation
 [OAuth 2 Only Protocol](http://alpha.sparkplatform.com/docs/authentication/oauth2_authentication)
