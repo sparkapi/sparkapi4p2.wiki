@@ -8,5 +8,9 @@ One of the options to authenticate with is using 'OAuth2' alone method.  This pa
      // To build the URI to redirect the end user to, invoke the "authentication_endpoint_uri" method, e.g.:
      header("Location: " . $api->authentication_endpoint_uri());
      
+     // After this "code" is retrieved and you are redirected back, you will need to issue a Grant request with the "code" value brought back.
+
+     $result = $api->Grant($code_value);
+
 # Spark Platform Documentation
 [OAuth 2 Only Protocol](http://alpha.sparkplatform.com/docs/authentication/oauth2_authentication)
