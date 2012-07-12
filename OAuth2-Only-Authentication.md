@@ -19,9 +19,9 @@ One of the options to authenticate with is using 'OAuth2' alone method.  This pa
         $accesst = $api->SetAccessToken($api->oauth_access_token);
         $refresht = $api->SetRefreshToken($api->oauth_refresh_token); 
      } else {
-	print_r("Something went wrong.");
-	echo "API Error Code: {$api->last_error_code}<br>\n";
-	echo "API Error Message: {$api->last_error_mess}<br>\n";
+          print_r("Something went wrong.");
+          echo "API Error Code: {$api->last_error_code}<br>\n";
+          echo "API Error Message: {$api->last_error_mess}<br>\n";
      };
      
      // These values can be saved and reused in future request then.
