@@ -8,11 +8,7 @@ With the newest release of the API, you can now authenticate using 'OpenId' and 
      // To build the URI to redirect the end user to, invoke the "authentication_endpoint_uri" method, e.g.:
      header("Location: " . $api->authentication_endpoint_uri());
      
-     // After this "code" is retrieved and you are redirected back, you will need to issue a Grant request with the "code" value brought back.
-
-     $result = $api->Grant($code_value);
-
-     // Once the Grant is returned, you'll want to test that it was successful and set your Access Token and Refresh Token
+     // After this "code" is retrieved and you are redirected back, you will need to issue a Grant request with the "code" value brought back.  Once the Grant is returned, you'll want to test that it was successful and set your Access Token and Refresh Token
      $grant = $api->Grant($result, "authorization_code");
 
      if ($grant == true) {
@@ -24,6 +20,17 @@ With the newest release of the API, you can now authenticate using 'OpenId' and 
           echo "API Error Code: {$api->last_error_code}<br>\n";
           echo "API Error Message: {$api->last_error_mess}<br>\n";
      };
+
+     // After this is settled, you should be able to make pulls from the system, for example:
+
+     $resultGetListings = $api-> GetListings();
+     if ($resultGetListings === false) {
+          echo "API Error Code: {$api->last_error_code}<br>\n";
+          echo "API Error Message: {$api->last_error_mess}<br>\n";
+          exit;
+     } else {
+          print_r($resultGetListings);
+     } ?> <br> <?php	
 
 # Spark Platform Documentation
 [OpenID + OAuth 2 Hybrid Protocol](http://alpha.sparkplatform.com/docs/authentication/openid_oauth2_authentication)
