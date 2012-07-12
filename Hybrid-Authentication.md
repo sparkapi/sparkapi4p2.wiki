@@ -12,5 +12,19 @@ With the newest release of the API, you can now authenticate using 'OpenId' and 
 
      $result = $api->Grant($code_value);
 
+     // Once the Grant is returned, you'll want to test that it was successful and set your Access Token and Refresh Token
+     $grant = $api->Grant($result, "authorization_code");
+
+     if ($grant == true) {
+        $accesst = $api->SetAccessToken($api->oauth_access_token);
+        $refresht = $api->SetRefreshToken($api->oauth_refresh_token); 
+     } else {
+	print_r("Something went wrong.");
+	echo "API Error Code: {$api->last_error_code}<br>\n";
+	echo "API Error Message: {$api->last_error_mess}<br>\n";
+     };
+     
+     // These values can be saved and reused in future request then.
+
 # Spark Platform Documentation
 [OpenID + OAuth 2 Hybrid Protocol](http://alpha.sparkplatform.com/docs/authentication/openid_oauth2_authentication)
