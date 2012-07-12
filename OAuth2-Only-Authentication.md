@@ -16,6 +16,7 @@ One of the options to authenticate with is using 'OAuth2' alone method.  This pa
      $grant = $api->Grant($result, "authorization_code");
 
      if ($grant == true) {
+        // These values can be saved and reused in future request then.
         $accesst = $api->SetAccessToken($api->oauth_access_token);
         $refresht = $api->SetRefreshToken($api->oauth_refresh_token); 
      } else {
@@ -23,8 +24,6 @@ One of the options to authenticate with is using 'OAuth2' alone method.  This pa
           echo "API Error Code: {$api->last_error_code}<br>\n";
           echo "API Error Message: {$api->last_error_mess}<br>\n";
      };
-     
-     // These values can be saved and reused in future request then.
 
 # Spark Platform Documentation
 [OAuth 2 Only Protocol](http://alpha.sparkplatform.com/docs/authentication/oauth2_authentication)
