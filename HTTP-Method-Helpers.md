@@ -1,7 +1,7 @@
 HTTP Method Helpers are the newest addition to the PHP Client.  They allow a generalized calling of the four services we allow in the Spark API.  It is currently available for a `get`, `post`, `put`, and `delete`.  Each event is documented within Core.php file on what `$options` can hold and use.
 
 #Example
-     	// Get Saved Searches
+     // Get Saved Searches
 	$resultgettest = $api->get("savedsearches", $options = array());
 	if ($resultgettest === false) {
 		echo "API Error Code: {$api->last_error_code}\n";
