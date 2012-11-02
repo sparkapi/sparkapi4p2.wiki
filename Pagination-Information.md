@@ -21,4 +21,4 @@ When the `_pagination` URI parameter is set to `1` or `count`, the following pro
     echo("Current page: " . $api->current_page . "\n");
 
 # Spark Platform Documentation
-[Pagination on the Search and Paging Syntax documentation](http://sparkplatform.com/docs/supporting_documentation/search_and_paging_syntax#pagination )
+[Pagination on the Search and Paging Syntax documentation](http://sparkplatform.com/docs/supporting_documentation/search_and_paging_syntax#pagination)
