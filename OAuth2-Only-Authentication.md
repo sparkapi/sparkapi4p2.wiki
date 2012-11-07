@@ -1,4 +1,4 @@
-One of the options to authenticate with is using 'OAuth2' alone method.  This page goes over the [OAuth2 Authentication](http://alpha.sparkplatform.com/docs/authentication/oauth2_authentication):
+One of the options to authenticate with is using 'OAuth2' alone method.  This page goes over the [OAuth2 Authentication](http://sparkplatform.com/docs/authentication/oauth2_authentication):
 
 # Example
      // Sets the OAuth2 only Authentication
@@ -33,4 +33,4 @@ One of the options to authenticate with is using 'OAuth2' alone method.  This pa
      } 	
 
 # Spark Platform Documentation
-[OAuth 2 Only Protocol](http://alpha.sparkplatform.com/docs/authentication/oauth2_authentication)
+[OAuth 2 Only Protocol](http://sparkplatform.com/docs/authentication/oauth2_authentication)
