@@ -1,6 +1,6 @@
 Applications that wish to integrate the Spark Bar in their application must use an [OpenID/OAuth 2 key](http://sparkplatform.com/docs/authentication/openid_oauth2_authentication).  [Spark API Auth](http://sparkplatform.com/docs/authentication/spark_api_authentication) keys will **not** be compatible with the Spark Bar.
 
-See also [Hybrid Authentication](https://github.com/sparkapi/sparkapi4p2/wiki/Hybrid-Authentication), which is a prerequisite to obtaining your OAuth 2 access token.
+See also [Hybrid Authentication](Hybrid-Authentication), which is a prerequisite to obtaining your OAuth 2 access token.
 
 # Example
      # First, you must obtain an OAuth 2 access token, which we'll assume is 
