@@ -11,7 +11,7 @@ $api = new SparkAPI_APIAuth("my_api_key", "my_api_secret");
 
 $api->SetApplicationName("PHP-CLI-Example");
 
-$api->api_base = "api.flexmls.com";
+$api->api_base = "sparkapi.com";
 
 // authenticate
 $result = $api->Authenticate();
