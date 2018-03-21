@@ -1,5 +1,7 @@
 OpenID Connect is the preferred authentication method for combining identity and API authorization in a single request. This should be used in place of the Hybrid OpenID/OAuth2 as well as standalone OpenID and OAuth2 authentication methods.
 
+The example below expects [composer](https://getcomposer.org/) to be installed and operating in your working directory.
+
 # Example  
      header('Content-Type: text/html; charset=UTF-8');  
        
