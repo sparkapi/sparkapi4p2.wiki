@@ -1,3 +1,5 @@
+This authentication method is now deprecated. Please see the `OpenID Connect Authentication` or `Access Token Authentication` wiki pages.  
+  
 One of the options to authenticate with is using 'OAuth2' alone method.  This page goes over the [OAuth2 Authentication](http://sparkplatform.com/docs/authentication/oauth2_authentication):
 
 # Example
